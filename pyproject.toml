@@ -5,9 +5,9 @@ description = "Metrics and methods for robustness evaluation of neural network i
 authors = [{ name = "Igor Buzhinsky", email = "igor.buzhinsky@gmail.com" }]
 license = "MIT"
 readme = "README.md"
-requires-python = ">=3.11,<4.0"
+requires-python = ">=3.11,!=3.14.1,<3.15"
 dependencies = [
-    "torch>=2.0",
+    "torch>=2.10",
     "torchvision>=0.15",
     "numpy",
     "scipy",
